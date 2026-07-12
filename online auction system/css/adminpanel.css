@@ -1,0 +1,85 @@
+﻿body 
+{
+    margin:0;
+    font-family:Sans-Serif;
+}
+.container 
+{
+    display: flex;
+    justify-content:space-between;
+}
+.main-content 
+{
+    width:70%;
+    padding:20px;
+}
+.right-sidebar 
+{
+    width:28%;
+    padding:20px;
+    borader-left: 1px solid #ccc;
+    
+}
+
+
+
+.sidebar 
+{
+    width:299px;
+    background-color:#265073;
+    color:#fff;
+    padding:20px;
+    height:712px;
+}
+.sidebar .logo 
+{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+.sidebar .ment 
+{
+    list-style:none;
+    padding:0;
+    height:578px;
+}
+.sidebar .ment li 
+{
+    margin-bottom:15px;
+}
+.sidebar .menu li a 
+{
+    text-decoration:none;
+    color:#fff;
+    display:block;
+    padding:10px;
+    border-radius:5px]
+}
+.sidebar .menu li a:hover 
+{
+    background-color:#1E3A8A;
+}
+.content 
+{
+    flex:1;
+    padding:20px;
+}
+.serch-bar 
+{
+    margin-bottom:20px;
+}
+.search-bar input 
+{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+.testers-list 
+{
+    list-style:none;
+    padding:0;
+}
+.testers-list li
+{
+    margin-bottom:10px;
+}

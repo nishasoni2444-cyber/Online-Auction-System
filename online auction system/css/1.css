@@ -1,0 +1,48 @@
+﻿
+body 
+{
+    font-family:Arial,Sans-sarif;
+    margin:0;
+    padding:0;
+    background-color:#f4f4f9;
+}
+.content 
+{
+    margin:20px;
+    padding:20;
+    background-color:White;
+    border-radius:10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.main 
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  background-color:#265073;
+   padding:10px 20px;
+}
+.logo-title 
+    {
+display:flex;
+align-items:center;
+gap:10px;
+
+}
+.logo-title img 
+{
+    text-align:justify;
+}
+.logo-title label 
+{
+    font-family:'Comic Sans-Serif MS ';
+    font-size:2rem;
+    color:White;
+    font-weight:bold;
+}
+
+
+    
+    
+
+  

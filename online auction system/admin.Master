@@ -1,0 +1,68 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="Online_Auction_System.Admin.Admin" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+      <link href="~/css/adminpanel.css" rel="Stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div>
+        <asp:ContentPlaceHolder ID="Content1" runat="server">
+        <div class="container">
+        <div class="sidebar" style="position:fixed; z-index:auto">
+        <div class="logo"
+        style="font-size:medium; font-weight:bold; font-family: 'Comic Sans-Serif'; height:90px;">
+        <span style="font-family: 'Comic Sans MS'; font-size: large; font-weight: bold; text-align: center;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <asp:ImageButton ID="ImageButton2" runat="server" Height="48px" Width="57px" 
+                BackColor="White" BorderColor="#CCCCC" ImageUrl="~/uploads/1.jpeg" />
+           &nbsp;&nbsp;
+           <br />
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Online Auction System
+            </span>
+            </div>
+         <ul class="menu">
+             <asp:Menu ID="Menu1" runat="server" onmenuitemclick="Menu1_MenuItemClick">
+                 <Items>
+                     <asp:MenuItem Text="Dashboard" Value="Dashboard" NavigateUrl="~/Dashboard.aspx"></asp:MenuItem>
+                      <asp:MenuItem Text="User Management" Value="Product Management" 
+                         NavigateUrl="~/Usermanagment.aspx" ></asp:MenuItem>
+                     <asp:MenuItem Text="Category Management" Value="Category Management" NavigateUrl="~/Categorymgt.aspx" 
+                         >
+                     </asp:MenuItem>
+                     <asp:MenuItem Text="Product Management" Value="Product Management" 
+                         NavigateUrl="~/ProductManagement.aspx" ></asp:MenuItem>
+                     <asp:MenuItem Text="Bid List" Value="Bid List" 
+                         NavigateUrl="~/Bidmanagement.aspx"></asp:MenuItem>
+                     <asp:MenuItem Text="Auction Management" Value="Auction Management" 
+                         NavigateUrl="~/AuctionManagement.aspx">
+                     </asp:MenuItem>
+                     <asp:MenuItem Text="Report" Value="Report" NavigateUrl="~/report.aspx"></asp:MenuItem>
+                     <asp:MenuItem NavigateUrl="~/loginn.aspx" Text="Log out" Value="Log out">
+                     </asp:MenuItem>
+                 </Items>
+
+             </asp:Menu>
+         </ul>
+     
+        </div>
+        </div>
+        </asp:ContentPlaceHolder>
+        <asp:ContentPlaceHolder ID="new" runat="server">
+
+            <p style="font-family: 'Comic Sans MS'; font-size: large; font-weight: bold">
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+            <p>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+                &nbsp;</p>
+            <p>
+                &nbsp;</p>
+
+        </asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>

@@ -1,0 +1,63 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site3.master.cs" Inherits="online_auction_system.Site3" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+         <link href="m1.css" rel="stylesheet" type="text/css" />
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+            <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                <p>
+                    &nbsp;</p>
+    
+            </asp:ContentPlaceHolder>
+            <div class="style1">
+                      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <asp:Image ID="Image1" runat="server" Height="41px" ImageUrl="~/img/1.jpg" 
+                          Width="65px" />
+                      &nbsp;<asp:Label ID="Label1" runat="server" Font-Bold="True" 
+                          Font-Names="Comic Sans MS" Font-Size="XX-Large" ForeColor="Black" 
+                          Text="Online Auction System"></asp:Label>
+                      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <asp:Button ID="Button1" runat="server" BorderColor="#CC0000" 
+                          BorderStyle="Ridge" Font-Bold="True" Font-Names="Comic Sans MS" 
+                          Font-Overline="False" Font-Size="Medium" Height="38px" Text="Admin" 
+                          Width="210px" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <asp:ImageButton ID="ImageButton2" runat="server" Height="69px" 
+                          ImageUrl="~/img/logout.jpg" Width="90px" />
+&nbsp;&nbsp;&nbsp;
+            <br />
+            <br />
+                  </div>
+    </div>
+
+        
+    <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server"   CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal" >
+                    <Items>
+                        <asp:MenuItem Text="Category" Value="Category" NavigateUrl="~/Category.aspx" 
+                            Selected="True">
+
+                            <asp:MenuItem NavigateUrl="~/Electronics.aspx" Text="Electronics" 
+                                Value="Electronics"></asp:MenuItem>
+                            <asp:MenuItem Text="Art" Value="Art"></asp:MenuItem>
+                            <asp:MenuItem Text="Others" Value="Others"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Seller" Value="Seller" NavigateUrl="~/Seller.aspx"/>
+                        <asp:MenuItem Text="Bidder" Value="Bidder"></asp:MenuItem>
+                        <asp:MenuItem Text="Customer" Value="Customer"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

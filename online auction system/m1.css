@@ -1,0 +1,103 @@
+﻿
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.image-container 
+{
+    position: relative;
+    width: 100%; 
+    height: 445px;
+    top: -45px;
+    left: 0px;
+}
+.image-background {
+    width: 100%;
+    height: 100%;
+
+}
+.label-3d 
+{
+        position: absolute;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+  
+
+    z-index: 1;    
+    font-size: 30px;
+    font-weight: bold;
+    color: #2196F3; 
+  
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: inline-block;
+
+    background-color: #ffffff;
+    border: 2px solid #2196F3;
+
+}
+
+
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar {
+    background-color: #444;
+    overflow: hidden;
+}
+
+div.hideSkiplink
+{
+    background-color:#3a4f63;
+    width:100%;
+}
+
+div.menu
+{
+    padding: 4px 0px 4px 8px;
+}
+
+div.menu ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+}
+
+div.menu ul li a, div.menu ul li a:visited
+{
+    background-color: #465c71;
+    border: 1px #4e667d solid;
+    color: #dde4ec;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu ul li a:hover
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+}
+
+div.menu ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+

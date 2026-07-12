@@ -1,0 +1,140 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="home.master.cs" Inherits="online_auction_system.home" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+        <style type="text/css">
+  
+    
+.main {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #0099FF; 
+    padding: 10px 20px; 
+}
+
+
+.logo-title {
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+}
+
+.logo-title img {
+    height: 66px; 
+    width: auto; 
+}
+
+.logo-title label {
+    font-family: 'Comic Sans MS';
+    font-size: 2rem; 
+    color: white; 
+    font-weight: bold;
+}
+
+/* Menu container */
+.menu {
+    display: flex;
+    align-items: center;
+}
+.menu {
+    display: flex;
+    align-items: center; /* Align menu items vertically */
+}
+
+.menu ul {
+    display: flex;
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    gap: 10px; 
+}
+
+.menu ul li {
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul li a {
+   
+    color: white; /* Blue text */
+    padding: 8px 16px; /* Padding inside menu items */
+    text-decoration: none; /* Remove underline */
+    font-size: 14px; /* Adjust font size */
+    font-weight: bold;
+    border: 1px solid #0099FF; 
+    border-radius: 4px; /* Rounded corners */
+    
+}
+
+.menu ul li a:hover {
+    background-color: #bfcbd6; 
+    color: #000; 
+}
+
+.menu ul li a:active {
+    background-color: #465c71; 
+    color: #cfdbe6; 
+}
+
+
+.image-container {
+    margin-top: 20px;
+    position: relative;
+}
+
+.image-container img {
+    width: 100%; 
+    height: auto; 
+}
+
+
+
+
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+<div class="main">
+
+    <div class="logo-title">
+        <asp:Image ID="Image1" runat="server" Height="66px" ImageUrl="~/img/1.jpg" />
+        <asp:Label ID="Label1" runat="server" Text="Online Auction System" 
+            Font-Bold="True" Font-Names="Comic Sans MS" ForeColor="White"></asp:Label>
+    </div>
+
+    
+    <div class="menu">
+        <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" 
+            Orientation="Horizontal" 
+            Font-Names="Comic Sans MS">
+            <DynamicMenuItemStyle BackColor="#0066FF" />
+            <DynamicMenuStyle BackColor="White" />
+            <Items>
+                <asp:MenuItem Text="Home" Value="Home" NavigateUrl="~/Homepage.aspx">
+                    <asp:MenuItem Text="Electronics" NavigateUrl="~/Electronics.aspx" />
+                    <asp:MenuItem Text="Art" Value="Art" />
+                    <asp:MenuItem Text="Others" Value="Others" />
+                </asp:MenuItem>
+                <asp:MenuItem Text="Seller" NavigateUrl="~/Seller.aspx" />
+                <asp:MenuItem Text="Bidder" Value="Bidder" />
+                <asp:MenuItem Text="Login" Value="Login" />
+            </Items>
+        </asp:Menu>
+    &nbsp;<asp:ImageButton ID="ImageButton1" runat="server" Height="49px" 
+            ImageUrl="~/img/logout.jpg" Width="55px" />
+    </div>
+</div>
+
+    </form>
+
+
+   
+</body>
+</html>
